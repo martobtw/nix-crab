@@ -94,34 +94,35 @@
       },
       "locked": {
         "dir": "packages/nix",
-        "lastModified": 1795299394,
-        "narHash": "sha256-BPZeT1hnHARhoEQwkUjW6WCUC4c7A7tE3Zrh9z76EeQ=",
+        "lastModified": 1796686151,
+        "narHash": "sha256-tEGMaM4BrcSkhQWRG2pU1Z35kyXYGVl/rD8aO50zCpg=",
         "owner": "SteamClientHomebrew",
         "repo": "Millennium",
-        "rev": "3b3702aa4838a22dbf7277dbd535d40499f26e4a",
+        "rev": "0f08fa06c23e8ed71b0456f0beed493bf2b54b0e",
         "type": "github"
       },
       "original": {
         "dir": "packages/nix",
         "owner": "SteamClientHomebrew",
         "repo": "Millennium",
+        "rev": "0f08fa06c23e8ed71b0456f0beed493bf2b54b0e",
         "type": "github"
       }
     },
     "millennium-src": {
       "flake": false,
       "locked": {
-        "lastModified": 1794587997,
-        "narHash": "sha256-UZQSHMsAaYTcx1TDAI7FTqVRsMpB1jLBL8kYKivwbYo=",
+        "lastModified": 1796682206,
+        "narHash": "sha256-lFpXOh+UNpv7LWqyAlnZeK566gDEkE9d0oy7lTHElm0=",
         "owner": "SteamClientHomebrew",
         "repo": "Millennium",
-        "rev": "ac5e1ad646b1d1dd76a04aecf32d9e5e41779201",
+        "rev": "eda756f13cf62cfb87165b88cd063a97e135696e",
         "type": "github"
       },
       "original": {
         "owner": "SteamClientHomebrew",
         "repo": "Millennium",
-        "rev": "ac5e1ad646b1d1dd76a04aecf32d9e5e41779201",
+        "rev": "eda756f13cf62cfb87165b88cd063a97e135696e",
         "type": "github"
       }
     },

@@ -32,7 +32,12 @@
       flake = false;
     };
     millennium = {
-      url = "github:SteamClientHomebrew/Millennium?dir=packages/nix";
+      # upstream removed packages/nix (the flake) in 507e440 — pinned to the
+      # last rev that still has it, so `nix flake update` can't die on it.
+      # the module below needs this flake layout (overlays.default +
+      # steam.nix path), so switching to nixpkgs' millennium is NOT a
+      # drop-in here. Re-pin to a future upstream rev if the flake returns.
+      url = "github:SteamClientHomebrew/Millennium/0f08fa06c23e8ed71b0456f0beed493bf2b54b0e?dir=packages/nix";
       inputs.nixpkgs.follows = "nixpkgs";
     };
     nix-flatpak.url = "github:gmodena/nix-flatpak";
